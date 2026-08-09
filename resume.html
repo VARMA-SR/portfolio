@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume - Manjunadha Varma</title>
+  <!-- Bootstrap 5 CSS -->
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="vendor/bootstrap-icons/font/bootstrap-icons.css">
+  
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      color: #334155;
+      background-color: #f8fafc;
+      padding: 40px 0;
+      line-height: 1.5;
+    }
+    
+    .resume-container {
+      max-width: 850px;
+      background: #ffffff;
+      padding: 50px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+      border-radius: 12px;
+      margin: 0 auto;
+      border: 1px solid #e2e8f0;
+      position: relative;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Outfit', sans-serif;
+      color: #0f172a;
+    }
+
+    h1 {
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: #71717a;
+      font-weight: 600;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #0f172a;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 6px;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title i {
+      color: #18181b;
+    }
+
+    .contact-item {
+      font-size: 0.9rem;
+      color: #475569;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .contact-item a {
+      color: #475569;
+      text-decoration: none;
+    }
+
+    .contact-item a:hover {
+      color: #09090b;
+    }
+
+    .skill-badge {
+      display: inline-block;
+      background-color: #f1f5f9;
+      color: #334155;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 550;
+      margin-right: 6px;
+      margin-bottom: 8px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .project-title {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #0f172a;
+    }
+
+    .date-badge {
+      font-size: 0.85rem;
+      color: #64748b;
+      font-weight: 500;
+    }
+
+    .bullet-points {
+      padding-left: 20px;
+      margin-bottom: 0;
+      font-size: 0.9rem;
+      color: #475569;
+    }
+
+    .bullet-points li {
+      margin-bottom: 6px;
+    }
+
+    .score-badge {
+      font-size: 0.8rem;
+      background: #f4f4f5;
+      color: #18181b;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+
+    /* Print styling overrides */
+    @media print {
+      body {
+        background-color: #ffffff;
+        padding: 0;
+        color: #000000;
+      }
+      .resume-container {
+        box-shadow: none;
+        padding: 20px;
+        border: none;
+        max-width: 100%;
+      }
+      .print-btn-container {
+        display: none !important;
+      }
+    }
+
+    .print-btn-container {
+      display: flex;
+      justify-content: flex-end;
+      max-width: 850px;
+      margin: 0 auto 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Print Button visible only on standalone view -->
+  <div class="print-btn-container px-3">
+    <button class="btn btn-outline-secondary btn-sm me-2" onclick="window.close()"><i class="bi bi-x-lg"></i> Close Tab</button>
+    <button class="btn btn-primary btn-sm" onclick="window.print()"><i class="bi bi-printer-fill"></i> Print Resume</button>
+  </div>
+
+  <div class="resume-container">
+    <!-- Header -->
+    <div class="row align-items-center">
+      <div class="col-md-7 text-center text-md-start">
+        <h1>Manjunadha Varma</h1>
+        <div class="subtitle">B.Tech Computer Science Student</div>
+      </div>
+      <div class="col-md-5 text-center text-md-end mt-3 mt-md-0">
+        <div class="contact-item justify-content-center justify-content-md-end mb-1">
+          <i class="bi bi-telephone-fill"></i> +91 9133606070
+        </div>
+        <div class="contact-item justify-content-center justify-content-md-end mb-1">
+          <i class="bi bi-envelope-fill"></i> <a href="mailto:manjunadhavarma123@gmail.com">manjunadhavarma123@gmail.com</a>
+        </div>
+        <div class="contact-item justify-content-center justify-content-md-end mb-1">
+          <i class="bi bi-geo-alt-fill"></i> Vijayawada, Andhra Pradesh, India
+        </div>
+        <div class="contact-item justify-content-center justify-content-md-end gap-3 mt-2">
+          <a href="https://linkedin.com/in/manjunadhavarma" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i> LinkedIn</a>
+          <a href="https://github.com/manjunadhavarma" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i> GitHub</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Summary -->
+    <h2 class="section-title"><i class="bi bi-file-person"></i> Summary</h2>
+    <p class="text-muted" style="font-size: 0.95rem;">
+      Motivated third-year B.Tech CSE student with a strong interest in full-stack web development and modern software solutions. Skilled in building responsive, user-focused applications using HTML, CSS, JavaScript, and Bootstrap, with foundational backend knowledge. Currently gaining hands-on experience through a self-paced internship at GenZ Educate Wing, and looking to contribute to innovative development teams.
+    </p>
+
+    <!-- Education -->
+    <h2 class="section-title"><i class="bi bi-book"></i> Education</h2>
+    <div class="mb-3">
+      <div class="d-flex justify-content-between align-items-baseline">
+        <span class="project-title">B.Tech in Computer Science Engineering</span>
+        <span class="date-badge">Expected Aug 2028</span>
+      </div>
+      <div class="d-flex justify-content-between align-items-baseline">
+        <span class="text-secondary" style="font-size: 0.9rem;">NRI Institute of Technology, Agiripalli</span>
+        <span class="score-badge">CGPA: 8.39/10</span>
+      </div>
+    </div>
+    
+    <div class="mb-3">
+      <div class="d-flex justify-content-between align-items-baseline">
+        <span class="project-title">Class XII (MPC)</span>
+        <span class="date-badge">2024</span>
+      </div>
+      <div class="d-flex justify-content-between align-items-baseline">
+        <span class="text-secondary" style="font-size: 0.9rem;">SARADA JUNIOR COLLEGE</span>
+        <span class="score-badge">Score: 817 Marks</span>
+      </div>
+    </div>
+
+    <div class="mb-3">
+      <div class="d-flex justify-content-between align-items-baseline">
+        <span class="project-title">Class X (SSC)</span>
+        <span class="date-badge">2022</span>
+      </div>
+      <div class="d-flex justify-content-between align-items-baseline">
+        <span class="text-secondary" style="font-size: 0.9rem;">VVEMS HIGH SCHOOL</span>
+        <span class="score-badge">Score: 93%</span>
+      </div>
+    </div>
+
+    <!-- Skills -->
+    <h2 class="section-title"><i class="bi bi-cpu"></i> Technical Skills</h2>
+    <div class="mb-3">
+      <div class="row">
+        <div class="col-sm-3 fw-bold" style="font-size: 0.9rem; color: #0f172a;">Languages:</div>
+        <div class="col-sm-9">
+          <span class="skill-badge">C</span>
+          <span class="skill-badge">C++</span>
+          <span class="skill-badge">Java</span>
+          <span class="skill-badge">Python</span>
+        </div>
+      </div>
+      <div class="row mt-2">
+        <div class="col-sm-3 fw-bold" style="font-size: 0.9rem; color: #0f172a;">Web Technologies:</div>
+        <div class="col-sm-9">
+          <span class="skill-badge">HTML5</span>
+          <span class="skill-badge">CSS3</span>
+          <span class="skill-badge">JavaScript</span>
+          <span class="skill-badge">Bootstrap 5</span>
+        </div>
+      </div>
+      <div class="row mt-2">
+        <div class="col-sm-3 fw-bold" style="font-size: 0.9rem; color: #0f172a;">Databases & Back:</div>
+        <div class="col-sm-9">
+          <span class="skill-badge">MySQL</span>
+          <span class="skill-badge">Firebase</span>
+          <span class="skill-badge">REST APIs</span>
+        </div>
+      </div>
+      <div class="row mt-2">
+        <div class="col-sm-3 fw-bold" style="font-size: 0.9rem; color: #0f172a;">Tools & Platforms:</div>
+        <div class="col-sm-9">
+          <span class="skill-badge">Git</span>
+          <span class="skill-badge">GitHub</span>
+          <span class="skill-badge">VS Code</span>
+          <span class="skill-badge">GitHub Pages</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Experience -->
+    <h2 class="section-title"><i class="bi bi-briefcase"></i> Experience</h2>
+    <div class="mb-3">
+      <div class="d-flex justify-content-between align-items-baseline">
+        <span class="project-title">Web Development Intern</span>
+        <span class="date-badge">May 2026 – Present</span>
+      </div>
+      <div class="text-secondary mb-2" style="font-size: 0.9rem;">GenZ Educate Wing</div>
+      <ul class="bullet-points">
+        <li>Pursuing a two-month self-paced internship focused on responsive, user-friendly web application development.</li>
+        <li>Applying frontend technologies (HTML5, CSS3, JavaScript, and Bootstrap) to build and deploy practical, project-based applications.</li>
+        <li>Strengthening knowledge of cross-browser layout compatibility and modern coding best practices.</li>
+      </ul>
+    </div>
+
+    <!-- Projects -->
+    <h2 class="section-title"><i class="bi bi-code-slash"></i> Projects</h2>
+    <div class="mb-3">
+      <div class="d-flex justify-content-between align-items-baseline">
+        <span class="project-title">MedAssist-360 — AI Emergency Triage Platform</span>
+        <span class="date-badge">HackFusion 2K26</span>
+      </div>
+      <div class="text-secondary mb-2" style="font-size: 0.85rem;">Technologies: HTML, CSS, JavaScript, AI APIs, Bootstrap</div>
+      <ul class="bullet-points">
+        <li>Designed a multilingual AI-powered triage prototype within 24 hours that allows users to parse prescriptions/medicines, type symptoms, and locate nearby medical centers.</li>
+        <li><strong>Achievement:</strong> Secured 25th position out of 307 participating teams.</li>
+      </ul>
+    </div>
+
+    <div class="mb-3">
+      <div class="d-flex justify-content-between align-items-baseline">
+        <span class="project-title">Personal Portfolio Website</span>
+        <span class="date-badge">2026</span>
+      </div>
+      <div class="text-secondary mb-2" style="font-size: 0.85rem;">Technologies: HTML5, CSS3, JavaScript, Bootstrap, GitHub Pages</div>
+      <ul class="bullet-points">
+        <li>Built a responsive, theme-switchable, and high-fidelity single-page portfolio layout for student profile documentation.</li>
+        <li>Implemented scroll animation handlers and touch-responsive modules.</li>
+      </ul>
+    </div>
+
+    <!-- Achievements -->
+    <h2 class="section-title"><i class="bi bi-trophy"></i> Achievements</h2>
+    <ul class="bullet-points">
+      <li><strong>HackFusion 2K26:</strong> Secured 25th position out of 307 competing teams in a 24-hour web platform build.</li>
+      <li><strong>GDG On Campus WOWFest 2026:</strong> Active participant in Google Developer Groups tech fest held at GITAM University, Visakhapatnam. Gained insight into emerging Web Dev standards.</li>
+    </ul>
+
+  </div>
+
+</body>
+</html>

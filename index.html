@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manjunadha Varma | CSE Student & Full-Stack Developer</title>
+
+  <!-- SEO & OpenGraph Meta Tags -->
+  <meta name="description"
+    content="Portfolio of Manjunadha Varma, B.Tech Computer Science Engineering student specializing in full-stack web development. Explore projects, technical skills, and internship details.">
+  <meta name="keywords"
+    content="Manjunadha Varma, Computer Science student, Full-Stack Developer, Web Development, Portfolio, Vijayawada, NRI Institute of Technology">
+  <meta name="author" content="Manjunadha Varma">
+  <meta property="og:title" content="Manjunadha Varma | Portfolio">
+  <meta property="og:description"
+    content="Personal portfolio website of Manjunadha Varma, CSE student and Web Developer.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://manjunadhavarma.github.io/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 font-family=%22Outfit, sans-serif%22 font-weight=%22800%22 fill=%22url(%23grad)%22>M</text><defs><linearGradient id=%22grad%22 x1=%220%25%22 y1=%220%25%22 x2=%22100%25%22 y2=%22100%25%22><stop offset=%220%25%22 style=%22stop-color:%23ffffff;stop-opacity:1%22 /><stop offset=%22100%25%22 style=%22stop-color:%2371717a;stop-opacity:1%22 /></linearGradient></defs></svg>">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="vendor/bootstrap-icons/font/bootstrap-icons.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+
+<body>
+
+  <!-- =========================================
+       1. NAVBAR SECTION
+       ========================================= -->
+  <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top">
+    <div class="container">
+      <a class="navbar-brand text-white" href="#home" id="nav-brand">
+        <span class="gradient-text">Varma</span>
+      </a>
+
+      <div class="d-flex align-items-center order-lg-last gap-2">
+        <!-- Theme Toggle Button -->
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark/light theme">
+          <i class="bi bi-moon-stars-fill" id="theme-icon"></i>
+        </button>
+        <!-- Resume Download CTA -->
+        <button class="btn-custom btn-custom-solid btn-custom-sm d-none d-sm-inline-flex" data-bs-toggle="modal"
+          data-bs-target="#resumeModal">
+          <i class="bi bi-file-earmark-person"></i> View Resume
+        </button>
+        <!-- Mobile Toggle Button -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+          aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="toggler-icon">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarContent">
+        <ul class="navbar-nav mb-2 mb-lg-0 me-lg-3">
+          <li class="nav-item">
+            <a class="nav-link active" href="#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#education">Education</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#skills">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#projects">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#experience">Experience</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#achievements">Achievements</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+          <!-- Mobile-only resume button -->
+          <li class="nav-item d-sm-none mt-3">
+            <button class="btn-custom btn-custom-solid w-100 justify-content-center" data-bs-toggle="modal"
+              data-bs-target="#resumeModal">
+              <i class="bi bi-file-earmark-person"></i> View Resume
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- =========================================
+       2. HERO / HOME SECTION
+       ========================================= -->
+  <section id="home" class="hero-section">
+    <div class="hero-background"></div>
+    <div class="container hero-content">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6 reveal reveal-left active">
+          <span class="hero-welcome">WELCOME TO MY PORTFOLIO</span>
+          <h1 class="hero-name">I'm <span class="gradient-text">Manjunadha Varma</span></h1>
+          <h2 class="hero-title">B.Tech Computer Science Engineering Student</h2>
+          <p class="hero-tagline">Building responsive, user-focused web applications with modern frontend techniques and
+            solid software engineering principles.</p>
+
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#projects" class="btn-custom btn-custom-solid">
+              <i class="bi bi-code-slash"></i> View Projects
+            </a>
+            <a href="#contact" class="btn-custom btn-custom-outline">
+              <i class="bi bi-chat-right-text"></i> Contact Me
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://www.linkedin.com/in/samanthapudi-manjunadha-varma-8b1613357?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer"
+              class="social-icon-btn" aria-label="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="https://github.com/manjunadhavarma" target="_blank" rel="noopener noreferrer"
+              class="social-icon-btn" aria-label="GitHub">
+              <i class="bi bi-github"></i>
+            </a>
+            <a href="mailto:manjunadhavarma123@gmail.com" class="social-icon-btn" aria-label="Email">
+              <i class="bi bi-envelope-fill"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-6 reveal reveal-right active">
+          <div class="lanyard-container" id="lanyard-container">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       3. ABOUT / PROFESSIONAL SUMMARY
+       ========================================= -->
+  <section id="about" class="section-padding bg-secondary-adjust">
+    <div class="container">
+      <h2 class="section-title text-center reveal reveal-up">About Me</h2>
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6 reveal reveal-left">
+          <div class="glass-card about-card">
+            <h3 class="mb-4">Professional Summary</h3>
+            <p class="mb-4">Hi! this is <strong>SAMANTHAPUDI MANJUNADHA VARMA</strong>, a passionate B.Tech student
+              specializing in Computer Science &amp; Engineering. I'm dedicated to building intelligent systems that
+              solve real-world problems and push the boundaries of what's possible with technology.</p>
+            <p>My journey in Computer Science is fueled by curiosity and a desire to create impactful solutions. I love
+              working on projects that combine deep learning, data analysis, and full-stack development to bring ideas
+              to life.</p>
+          </div>
+        </div>
+        <div class="col-lg-6 reveal reveal-right">
+          <div class="about-metrics">
+            <div class="glass-card metric-box">
+              <span class="metric-num">8.39</span>
+              <span class="metric-label">B.Tech CGPA</span>
+            </div>
+            <div class="glass-card metric-box">
+              <span class="metric-num">Top 25</span>
+              <span class="metric-label">HackFusion 2K26 (307 Teams)</span>
+            </div>
+            <div class="glass-card metric-box">
+              <span class="metric-num">3+</span>
+              <span class="metric-label">Languages Mastered</span>
+            </div>
+            <div class="glass-card metric-box">
+              <span class="metric-num">2 Months</span>
+              <span class="metric-label">GenZ Dev Internship</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Info Cards Row (NAME / DEPARTMENT / LOCATION / STATUS) -->
+      <div class="row g-3 mt-2 reveal reveal-up">
+        <div class="col-6 col-md-3">
+          <div class="info-card">
+            <span class="info-card-label">NAME</span>
+            <span class="info-card-value">MANJUNADHA VARMA</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="info-card">
+            <span class="info-card-label">DEPARTMENT</span>
+            <span class="info-card-value">CSE</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="info-card">
+            <span class="info-card-label">LOCATION</span>
+            <span class="info-card-value"><span class="info-card-pin">📍</span> India</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="info-card">
+            <span class="info-card-label">STATUS</span>
+            <span class="info-card-value info-card-status"><span class="status-dot"></span> Open to Opportunities</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       4. EDUCATION SECTION
+       ========================================= -->
+  <section id="education" class="section-padding">
+    <div class="container">
+      <h2 class="section-title text-center reveal reveal-up">Education</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="timeline">
+
+            <div class="timeline-item reveal reveal-up">
+              <div class="timeline-dot"></div>
+              <div class="glass-card timeline-card">
+                <span class="timeline-date">Expected August 2028</span>
+                <h3 class="timeline-title">B.Tech in Computer Science & Engineering</h3>
+                <h4 class="timeline-subtitle">NRI Institute of Technology, Agiripalli</h4>
+                <p>Developing strong fundamentals in core computer science courses, data structures, algorithms,
+                  databases, and software engineering. Engaging actively in coding hackathons and technical community
+                  work.</p>
+                <span class="timeline-badge"><i class="bi bi-award"></i> CGPA: 8.39/10</span>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal reveal-up">
+              <div class="timeline-dot"></div>
+              <div class="glass-card timeline-card">
+                <span class="timeline-date">2022 - 2024</span>
+                <h3 class="timeline-title">Class XII (MPC)</h3>
+                <h4 class="timeline-subtitle">SARADA JUNIOR COLLEGE</h4>
+                <p>Completed higher secondary education focusing on Mathematics, Physics, and Chemistry courses.</p>
+                <span class="timeline-badge"><i class="bi bi-award"></i> Score: 817 Marks</span>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal reveal-up">
+              <div class="timeline-dot"></div>
+              <div class="glass-card timeline-card">
+                <span class="timeline-date">2022 Graduate</span>
+                <h3 class="timeline-title">Class X (SSC)</h3>
+                <h4 class="timeline-subtitle">VVEMS HIGH SCHOOL</h4>
+                <p>Completed basic academic education with excellent academic records.</p>
+                <span class="timeline-badge"><i class="bi bi-award"></i> Score: 93%</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       5. TECHNICAL SKILLS SECTION
+       ========================================= -->
+  <section id="skills" class="section-padding bg-secondary-adjust">
+    <div class="container">
+      <h2 class="section-title text-center reveal reveal-up">Technical Skills</h2>
+      <div class="row g-4">
+
+        <div class="col-md-6 col-lg-3 reveal reveal-up">
+          <div class="glass-card skills-category">
+            <h3 class="skills-category-title"><i class="bi bi-braces"></i> Languages</h3>
+            <div class="skills-grid">
+              <span class="skill-tag"><i class="bi bi-filetype-c text-info"></i> C</span>
+              <span class="skill-tag"><i class="bi bi-filetype-cpp text-info"></i> C++</span>
+              <span class="skill-tag"><i class="bi bi-filetype-java text-warning"></i> Java</span>
+              <span class="skill-tag"><i class="bi bi-filetype-py text-primary"></i> Python</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 reveal reveal-up delay-100">
+          <div class="glass-card skills-category">
+            <h3 class="skills-category-title"><i class="bi bi-window-sidebar"></i> Web Frontend</h3>
+            <div class="skills-grid">
+              <span class="skill-tag"><i class="bi bi-filetype-html text-danger"></i> HTML5</span>
+              <span class="skill-tag"><i class="bi bi-filetype-css text-primary"></i> CSS3</span>
+              <span class="skill-tag"><i class="bi bi-filetype-js text-warning"></i> JavaScript</span>
+              <span class="skill-tag"><i class="bi bi-bootstrap-fill text-purple" style="color: #7952b3;"></i>
+                Bootstrap</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 reveal reveal-up delay-200">
+          <div class="glass-card skills-category">
+            <h3 class="skills-category-title"><i class="bi bi-database"></i> Databases & Backend</h3>
+            <div class="skills-grid">
+              <span class="skill-tag"><i class="bi bi-database-fill-gear text-success"></i> MySQL</span>
+              <span class="skill-tag"><i class="bi bi-fire text-warning"></i> Firebase</span>
+              <span class="skill-tag"><i class="bi bi-server text-muted"></i> Backend APIs</span>
+              <span class="skill-tag"><i class="bi bi-globe2 text-info"></i> HTTP / REST</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3 reveal reveal-up delay-300">
+          <div class="glass-card skills-category">
+            <h3 class="skills-category-title"><i class="bi bi-gear-fill"></i> Tools & Platforms</h3>
+            <div class="skills-grid">
+              <span class="skill-tag"><i class="bi bi-git text-danger"></i> Git</span>
+              <span class="skill-tag"><i class="bi bi-github"></i> GitHub</span>
+              <span class="skill-tag"><i class="bi bi-terminal-fill text-success"></i> VS Code</span>
+              <span class="skill-tag"><i class="bi bi-cloud-arrow-up text-primary"></i> Pages</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       6. PROJECTS SECTION
+       ========================================= -->
+  <section id="projects" class="section-padding">
+    <div class="container">
+      <h2 class="section-title text-center reveal reveal-up">Projects</h2>
+      <div class="row g-4 justify-content-center">
+
+        <!-- Project 1: MedAssist-360 -->
+        <div class="col-lg-6 reveal reveal-left">
+          <div class="glass-card project-card position-relative">
+            <span class="project-badge gradient-bg">🏆 25th / 307 at HackFusion</span>
+            <div class="project-body">
+              <h3 class="project-title">MedAssist-360</h3>
+              <p class="project-desc">A multilingual AI-powered emergency triage prototype that helps users understand
+                symptoms, decrypt medicine prescriptions, and locate appropriate nearby hospitals dynamically. Shipped
+                as a fully functional prototype within a challenging 24-hour limit.</p>
+
+              <div class="project-tech">
+                <span class="tech-pill">HTML5</span>
+                <span class="tech-pill">CSS3</span>
+                <span class="tech-pill">JavaScript</span>
+                <span class="tech-pill">AI APIs</span>
+                <span class="tech-pill">Bootstrap</span>
+              </div>
+
+              <div class="project-links mt-auto">
+                <a href="https://github.com/manjunadhavarma/MedAssist-360" target="_blank" rel="noopener noreferrer"
+                  class="project-link">
+                  <i class="bi bi-github"></i> Codebase
+                </a>
+                <a href="#" class="project-link text-muted" aria-disabled="true">
+                  <i class="bi bi-play-circle"></i> Live Demo (Triage)
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: Personal Portfolio Website -->
+        <div class="col-lg-6 reveal reveal-right">
+          <div class="glass-card project-card position-relative">
+            <span class="project-badge bg-info text-dark">🚀 Active Project</span>
+            <div class="project-body">
+              <h3 class="project-title">Personal Portfolio Website</h3>
+              <p class="project-desc">A premium single-page portfolio layout showcasing academic progress, projects,
+                achievements, and technical skillset. Integrates a light/dark theme switch, responsive components,
+                timeline animations, and a contact gateway.</p>
+
+              <div class="project-tech">
+                <span class="tech-pill">HTML5</span>
+                <span class="tech-pill">CSS3</span>
+                <span class="tech-pill">JavaScript</span>
+                <span class="tech-pill">Bootstrap 5</span>
+                <span class="tech-pill">GitHub Pages</span>
+              </div>
+
+              <div class="project-links mt-auto">
+                <a href="https://github.com/manjunadhavarma/portfolio" target="_blank" rel="noopener noreferrer"
+                  class="project-link">
+                  <i class="bi bi-github"></i> Source Code
+                </a>
+                <a href="#home" class="project-link">
+                  <i class="bi bi-link-45deg"></i> Interactive Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       7. INTERNSHIP / EXPERIENCE TIMELINE
+       ========================================= -->
+  <section id="experience" class="section-padding bg-secondary-adjust">
+    <div class="container">
+      <h2 class="section-title text-center reveal reveal-up">Professional Experience</h2>
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="timeline">
+
+            <div class="timeline-item reveal reveal-up">
+              <div class="timeline-dot"></div>
+              <div class="glass-card timeline-card">
+                <span class="timeline-date">May 2026 - Present</span>
+                <h3 class="timeline-title">Web Development Intern</h3>
+                <h4 class="timeline-subtitle">GenZ Educate Wing</h4>
+                <p>Participating in an intensive, self-paced web development internship focused on building interactive
+                  front-end web applications and modern layouts.</p>
+                <ul class="text-secondary mt-2 ms-3">
+                  <li>Building mobile-first frontend pages utilizing HTML5, CSS3, JavaScript, and Bootstrap modules.
+                  </li>
+                  <li>Applying semantic HTML principles and CSS structure guides to assure fast, accessible rendering.
+                  </li>
+                  <li>Integrating clean API endpoints and strengthening version control skills on Git/GitHub.</li>
+                </ul>
+                <span class="timeline-badge"><i class="bi bi-clock-history"></i> Two-Month Self-Paced Role</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       8. ACHIEVEMENTS & ACTIVITIES
+       ========================================= -->
+  <section id="achievements" class="section-padding">
+    <div class="container">
+      <h2 class="section-title text-center reveal reveal-up">Achievements & Activities</h2>
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-md-6 col-lg-5 reveal reveal-left">
+          <div class="glass-card achievement-card h-100">
+            <div class="achievement-icon">
+              <i class="bi bi-trophy-fill"></i>
+            </div>
+            <div class="achievement-text">
+              <h4>HackFusion 2K26 Winner</h4>
+              <p class="text-secondary">Secured the 25th position out of 307 teams. Successfully designed, developed,
+                and deployed the MedAssist-360 AI emergency triage prototype within a strict 24-hour hackathon
+                environment.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-5 reveal reveal-right">
+          <div class="glass-card achievement-card h-100">
+            <div class="achievement-icon">
+              <i class="bi bi-globe"></i>
+            </div>
+            <div class="achievement-text">
+              <h4>GDG On Campus WOWFest 2026</h4>
+              <p class="text-secondary">Participated in the annual tech fest held at GITAM University, Visakhapatnam.
+                Gained insight into emerging web concepts, cloud engineering, peer developer collaborations, and career
+                opportunities.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       9. CONTACT SECTION
+       ========================================= -->
+  <section id="contact" class="section-padding bg-secondary-adjust">
+    <div class="container">
+      <h2 class="section-title text-center reveal reveal-up">Get In Touch</h2>
+      <div class="row g-4">
+
+        <!-- Info Column -->
+        <div class="col-lg-5 reveal reveal-left">
+          <div class="glass-card contact-info-card">
+            <h3>Contact Details</h3>
+            <p class="mt-2 text-secondary">Feel free to reach out to me for internship opportunities, project
+              collaborations, or just a quick tech conversation.</p>
+
+            <ul class="contact-info-list">
+              <li class="contact-info-item">
+                <div class="contact-info-icon">
+                  <i class="bi bi-telephone-fill"></i>
+                </div>
+                <div class="contact-info-text">
+                  <label>Call Me</label>
+                  <span>+91 9133606070</span>
+                </div>
+              </li>
+
+              <li class="contact-info-item">
+                <div class="contact-info-icon">
+                  <i class="bi bi-envelope-fill"></i>
+                </div>
+                <div class="contact-info-text">
+                  <label>Email Address</label>
+                  <span>manjunadhavarma123@gmail.com</span>
+                </div>
+              </li>
+
+              <li class="contact-info-item">
+                <div class="contact-info-icon">
+                  <i class="bi bi-geo-alt-fill"></i>
+                </div>
+                <div class="contact-info-text">
+                  <label>Current Location</label>
+                  <span>Vijayawada, Andhra Pradesh - 521108</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="d-flex gap-3 mt-4">
+              <a href="https://www.linkedin.com/in/samanthapudi-manjunadha-varma-8b1613357?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer"
+                class="social-icon-btn" aria-label="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              <a href="https://github.com/manjunadhavarma" target="_blank" rel="noopener noreferrer"
+                class="social-icon-btn" aria-label="GitHub">
+                <i class="bi bi-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Column -->
+        <div class="col-lg-7 reveal reveal-right">
+          <div class="glass-card contact-form-card">
+            <h3>Send a Message</h3>
+
+            <form action="https://formspree.io/f/manjunadhavarma123@gmail.com" method="POST" id="contactForm"
+              class="mt-4">
+              <div class="row">
+                <div class="col-md-6 form-group">
+                  <label for="form-name" class="form-label">Your Name</label>
+                  <input type="text" name="name" class="form-control form-control-custom" id="form-name"
+                    placeholder="John Doe" required>
+                </div>
+                <div class="col-md-6 form-group">
+                  <label for="form-email" class="form-label">Email Address</label>
+                  <input type="email" name="_replyto" class="form-control form-control-custom" id="form-email"
+                    placeholder="john@example.com" required>
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="form-subject" class="form-label">Subject</label>
+                <input type="text" name="_subject" class="form-control form-control-custom" id="form-subject"
+                  placeholder="Project Discussion" required>
+              </div>
+              <div class="form-group">
+                <label for="form-message" class="form-label">Message Details</label>
+                <textarea name="message" rows="5" class="form-control form-control-custom" id="form-message"
+                  placeholder="Hi Manjunadha, I'd like to collaborate..." required></textarea>
+              </div>
+
+              <!-- Anti-Spam (Formspree redirection setting) -->
+              <input type="hidden" name="_next" value="">
+
+              <button type="submit" class="btn-custom btn-custom-solid w-100 justify-content-center mt-3">
+                <i class="bi bi-send-fill"></i> Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================
+       10. FOOTER SECTION
+       ========================================= -->
+  <footer class="footer-custom text-center">
+    <div class="container">
+      <div class="footer-logo">
+        <span class="gradient-text">Varma</span>
+      </div>
+      <p class="text-secondary mb-3">Computer Science Engineering Student & Full-Stack Developer</p>
+
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="footer-socials">
+        <a href="https://www.linkedin.com/in/samanthapudi-manjunadha-varma-8b1613357?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android" target="_blank" rel="noopener noreferrer"
+          class="social-icon-btn" aria-label="LinkedIn">
+          <i class="bi bi-linkedin"></i>
+        </a>
+        <a href="https://github.com/manjunadhavarma" target="_blank" rel="noopener noreferrer" class="social-icon-btn"
+          aria-label="GitHub">
+          <i class="bi bi-github"></i>
+        </a>
+        <a href="mailto:manjunadhavarma123@gmail.com" class="social-icon-btn" aria-label="Email">
+          <i class="bi bi-envelope-fill"></i>
+        </a>
+      </div>
+
+      <div class="footer-copyright">
+        <p class="mb-0">&copy; <span id="current-year">2026</span> Manjunadha Varma. All rights reserved.</p>
+        <p class="small text-muted mt-1" style="font-size: 0.75rem;">Crafted with passion using HTML, CSS, JavaScript,
+          and Bootstrap 5.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================
+       RESUME VIEW MODAL
+       ========================================= -->
+  <div class="modal fade" id="resumeModal" tabindex="-1" aria-labelledby="resumeModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content modal-content-custom">
+        <div class="modal-header modal-header-custom">
+          <h5 class="modal-title" id="resumeModalLabel"><i class="bi bi-file-earmark-person-fill gradient-text"></i>
+            Curriculum Vitae</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-0">
+          <iframe src="resume.html" class="resume-iframe" title="Manjunadha Varma Resume"></iframe>
+        </div>
+        <div class="modal-footer modal-header-custom d-flex justify-content-between">
+          <button type="button" class="btn-custom btn-custom-outline btn-custom-sm"
+            data-bs-dismiss="modal">Close</button>
+          <a href="resume.html" target="_blank" class="btn-custom btn-custom-solid btn-custom-sm">
+            <i class="bi bi-box-arrow-up-right"></i> Open in New Tab / Print
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5 Bundle JS (with Popper) -->
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Three.js UMD Library -->
+  <script src="vendor/three/three.min.js"></script>
+
+  <!-- Lanyard Physics Simulation -->
+  <script src="lanyard.js?v=4"></script>
+
+  <!-- Custom JS -->
+  <script src="app.js?v=4"></script>
+</body>
+
+</html>
